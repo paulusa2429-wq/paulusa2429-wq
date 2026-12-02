@@ -21,6 +21,9 @@ Proofaro checks your meetings, documents and drafts against each other and catch
 
 ### 📌 More projects
 
+- 🌙 **Moonshot MAGAX** — a Web3 token presale project — [moonshotmagax.com](https://moonshotmagax.com)
+- 🧒 **Milo & Mili – Nursery Rhymes** — a kids' learning channel on YouTube (the Choo Choo Train series: colors, shapes, counting, ABC)
+- 🍭 **Sweet Robo** — automated cotton candy vending machines — hardware, permits and locations in progress
 - 🎤 **[braj-ras-karaoke](https://github.com/paulusa2429-wq/braj-ras-karaoke)** — Braj Ras karaoke with a synced lyrics highlighter
 - 🖥️ **[localnote-website](https://github.com/paulusa2429-wq/localnote-website)** — the marketing site for my private AI meeting-notes app
 
@@ -35,6 +38,20 @@ Proofaro checks your meetings, documents and drafts against each other and catch
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
   <img src="https://img.shields.io/badge/LLMs%20%7C%20Local%20AI-7C3AED?style=for-the-badge" alt="Local AI">
   <img src="https://img.shields.io/badge/Whisper%20ASR-111111?style=for-the-badge" alt="Whisper ASR">
+</p>
+
+### 🤖 AI technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Large%20Language%20Models-7C3AED?style=for-the-badge" alt="Large Language Models">
+  <img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge" alt="AI Agents">
+  <img src="https://img.shields.io/badge/RAG%20%7C%20Semantic%20Search-5B21B6?style=for-the-badge" alt="RAG and Semantic Search">
+  <img src="https://img.shields.io/badge/Embeddings-5B21B6?style=for-the-badge" alt="Embeddings">
+  <img src="https://img.shields.io/badge/On--Device%20Inference%20(GGUF)-4C1D95?style=for-the-badge" alt="On-device inference">
+  <img src="https://img.shields.io/badge/Speaker%20Diarization-4C1D95?style=for-the-badge" alt="Speaker Diarization">
+  <img src="https://img.shields.io/badge/MCP%20(Model%20Context%20Protocol)-312E81?style=for-the-badge" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-312E81?style=for-the-badge" alt="Prompt Engineering">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
 </p>
 
 ### 📊 GitHub stats
